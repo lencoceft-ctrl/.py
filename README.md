@@ -13,6 +13,20 @@
 - **Gatilho de Nascimento:** Finalização do carregamento de dados (Data Boot)
 - **Regra de Código:** `if days == 15: hatch_digitama()`"
   
+"### 🧬 Estágio Baby I: [Nome sugerido: Greymon-Slime ou Datamon-Baby]
+- **Aparência:** Uma pequena massa gelatinosa cor de cinza (cor de dado original). Possui olhos fofos e expressivos.
+- **Habilidade:** Bolhas de Ar (ou "Bolhas de Pixel") 🫧
+- **Efeito:** Ataque padrão de bebês digimon para afastar ameaças.
+- **Evolução:** Em 15 dias, os dados cinzas absorvem a energia do terreno e se tornam o NaturePatamon."
 
+- # Dados do Qi-mon
+nome = "Qi-mon"
+estagio = "Baby I"
+cor = "Cinza"
+
+# Regra de Nascimento
+dias_para_chocar = 15
+if dias_para_chocar == 0:
+    print(nome + " nasceu do Digitama!")
 
 
